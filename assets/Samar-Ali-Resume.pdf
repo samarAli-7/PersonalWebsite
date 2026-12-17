@@ -1,1017 +1,154 @@
 %PDF-1.4
-%âãÏÓ
+%“Œ‹ž ReportLab Generated PDF document (opensource)
 1 0 obj
 <<
-/Producer (pypdf)
-/Title (Samar Ali Resume)
-/Author (Samar Ali)
+/F1 2 0 R /F2 3 0 R
 >>
 endobj
 2 0 obj
 <<
-/Type /Pages
-/Count 1
-/Kids [ 4 0 R ]
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
 >>
 endobj
 3 0 obj
 <<
-/Type /Catalog
-/Pages 2 0 R
-/Outlines 9 0 R
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
 >>
 endobj
 4 0 obj
 <<
-/Contents 19 0 R
-/MediaBox [ 0 0 595.2756 841.8898 ]
-/Resources <<
-/Font 6 0 R
-/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->>
-/Rotate 0
-/Trans <<
->>
-/Type /Page
-/Parent 2 0 R
-/Annots [ 10 0 R 11 0 R 12 0 R 13 0 R 14 0 R 15 0 R 16 0 R 17 0 R 18 0 R ]
+/A <<
+/S /URI /Type /Action /URI (mailto:samarali.01491625@gmail.com)
+>> /Border [ 0 0 0 ] /Rect [ 171.5445 776.6898 291.182 786.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 5 0 obj
 <<
-/Length 11980
+/A <<
+/S /URI /Type /Action /URI (https://samarali.vercel.app/)
+>> /Border [ 0 0 0 ] /Rect [ 369.399 776.6898 400.577 786.8898 ] /Subtype /Link /Type /Annot
 >>
-stream
-1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
-q
-1 0 0 1 45.68504 785.5433 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 4 Tm /F2 18 Tf 22 TL 201.9578 0 Td (SAMAR ALI) Tj T* -201.9578 0 Td ET
-Q
-Q
-q
-1 0 0 1 45.68504 783.5433 cm
-Q
-q
-1 0 0 1 45.68504 772.5433 cm
-q
-BT 1 0 0 1 0 2.5 Tm 76.25351 0 Td 11 TL /F1 8.5 Tf .2 .2 .2 rg (Delhi, India · ) Tj .043137 .239216 .568627 rg (samarali.01491625@gmail.com) Tj .2 .2 .2 rg ( · +91 9953500019 · ) Tj .043137 .239216 .568627 rg (Portfolio) Tj .2 .2 .2 rg <20b720> Tj .043137 .239216 .568627 rg (GitHub) Tj .2 .2 .2 rg <20b720> Tj .043137 .239216 .568627 rg (LinkedIn) Tj T* -76.25351 0 Td ET
-Q
-Q
-q
-1 0 0 1 45.68504 754.5433 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 3 Tm /F2 10 Tf 13 TL (RESEARCH FOCUS) Tj T* ET
-Q
-Q
-q
-1 0 0 1 45.68504 752.9433 cm
-q
-.6 w
-1 J
-0 0 0 RG
-n 0 0 m 503.9055 0 l S
-Q
-Q
-q
-1 0 0 1 45.68504 719.6433 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 22 Tm /F1 8.3 Tf 10.1 TL (Speech enhancement, source separation, target-speaker extraction, beamforming, and robust ASR; efficient multimodal \(vision, audio,) Tj T* (language\) systems deployed on edge hardware; detection, classification, and localization for autonomous systems, including UAVs and) Tj T* (UGVs.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 45.68504 701.6433 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 3 Tm /F2 10 Tf 13 TL (ACHIEVEMENTS) Tj T* ET
-Q
-Q
-q
-1 0 0 1 45.68504 700.0433 cm
-q
-.6 w
-1 J
-0 0 0 RG
-n 0 0 m 503.9055 0 l S
-Q
-Q
-q
-1 0 0 1 45.68504 686.9433 cm
-q
-BT 1 0 0 1 0 1.8 Tm 10.1 TL /F2 8.3 Tf 0 0 0 rg (1st Place, Technical Capabilities Award \($300,000\), DARPA Triage Challenge Finals) Tj /F1 8.3 Tf ( \(Disaster City, College Station, TX · Nov 2026\)) Tj T* ET
-Q
-Q
-q
-1 0 0 1 45.68504 666.7433 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 11.9 Tm /F1 8.3 Tf 10.1 TL (Awarded to UAS-DTU for overall performance on the component-testing gates, competing against elite finalist teams that included) Tj T* (Carnegie Mellon University\222s Team Chiron. Followed a 2nd-place finish at Challenge Event 2 \(2025, $150,000\).) Tj T* ET
-Q
-Q
-q
-1 0 0 1 45.68504 636.4433 cm
-q
-BT 1 0 0 1 0 22 Tm 10.1 TL /F2 8.3 Tf 0 0 0 rg (My contribution:) Tj /F1 8.3 Tf ( built the audio pipeline for our autonomous triage system and the custom hardware behind it: a lab-built microphone) Tj T* (array with custom firmware, paired with a multichannel hybrid of neural adaptive beamforming and classical signal processing, plus) Tj T* (ASR/TTS. Validated in field tests before the Finals.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 45.68504 626.3433 cm
-q
-BT 1 0 0 1 0 1.8 Tm 10.1 TL /F2 8.3 Tf 0 0 0 rg (1st Prize, Electronics Prototyping Competition) Tj /F1 8.3 Tf ( \(Delhi Technological University\) · ) Tj .043137 .239216 .568627 rg (OmniControl) Tj T* ET
-Q
-Q
-q
-1 0 0 1 45.68504 608.3433 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 3 Tm /F2 10 Tf 13 TL (EDUCATION) Tj T* ET
-Q
-Q
-q
-1 0 0 1 45.68504 606.7433 cm
-q
-.6 w
-1 J
-0 0 0 RG
-n 0 0 m 503.9055 0 l S
-Q
-Q
-q
-1 0 0 1 42.51969 591.7433 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 0 cm
-q
-BT 1 0 0 1 0 2.8 Tm 12 TL /F2 9.2 Tf 0 0 0 rg (B.Tech, Electronics & Communication Engineering \(VLSI Design & Technology\)) Tj T* ET
-Q
-Q
-q
-1 0 0 1 368.5039 0 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.8 Tm /F1 9.2 Tf 12 TL 14.90108 0 Td (2025 to Present · 8.0/10 CGPA) Tj T* -14.90108 0 Td ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 45.68504 581.6433 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 1.8 Tm /F1 8.3 Tf 10.1 TL (Delhi Technological University, New Delhi · Expected graduation: 06/29) Tj T* ET
-Q
-Q
-q
-1 0 0 1 45.68504 563.6433 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 3 Tm /F2 10 Tf 13 TL (EXPERIENCE) Tj T* ET
-Q
-Q
-q
-1 0 0 1 45.68504 562.0433 cm
-q
-.6 w
-1 J
-0 0 0 RG
-n 0 0 m 503.9055 0 l S
-Q
-Q
-q
-1 0 0 1 42.51969 547.0433 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 0 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.8 Tm /F2 9.2 Tf 12 TL (Software Engineer · UAS-DTU \(Unmanned Aerial Systems Lab\)) Tj T* ET
-Q
-Q
-q
-1 0 0 1 368.5039 0 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.8 Tm /F1 9.2 Tf 12 TL 57.85588 0 Td (Sep 2025 to Present) Tj T* -57.85588 0 Td ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 45.68504 516.7433 cm
-q
-BT 1 0 0 1 1 22 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
-0 0 0 rg
-BT 1 0 0 1 10 22 Tm /F1 8.3 Tf 10.1 TL .5 0 Td (Worked on deployed autonomous robotics \(UAV/UGV\) for detection, mapping, classification, localization, and triage, assisting medics) Tj T* -0.5 0 Td (in assessing casualties using data collected from our own systems; developed the models and algorithms for these tasks. Read) Tj T* (extensively across AI, especially audio, and reproduced and benchmarked many papers.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 45.68504 485.4433 cm
-q
-BT 1 0 0 1 1 22 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
-0 0 0 rg
-BT 1 0 0 1 10 22 Tm /F1 8.3 Tf 10.1 TL .5 0 Td (Own the speech and audio subsystem \(ASR, TTS, fine-tuned language model\) for our autonomous triage robots, and built the audio) Tj T* -0.5 0 Td (pipeline for the DARPA Triage Challenge Finals system: a lab-built microphone array with custom firmware and a multichannel hybrid) Tj T* (of neural adaptive beamforming and signal processing, validated in field tests.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 45.68504 464.2433 cm
-q
-BT 1 0 0 1 1 11.9 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
-0 0 0 rg
-BT 1 0 0 1 10 11.9 Tm /F1 8.3 Tf 10.1 TL .5 0 Td (Fine-tuned open-source language and vision-language models, ran them locally, and deployed them on real edge hardware on the) Tj T* -0.5 0 Td (robots, benchmarking and optimizing inference time for on-robot use.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 45.68504 453.1433 cm
-q
-BT 1 0 0 1 1 1.8 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
-0 0 0 rg
-BT 1 0 0 1 10 1.8 Tm /F1 8.3 Tf 10.1 TL .5 0 Td (Developed a UAV-swarm control and monitoring GUI and tuned Pixhawk/ArduPilot flight controllers for field operations.) Tj T* -0.5 0 Td ET
-Q
-Q
-q
-1 0 0 1 45.68504 449.1433 cm
-Q
-q
-1 0 0 1 42.51969 437.1433 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 0 cm
-q
-BT 1 0 0 1 0 2.8 Tm 12 TL /F2 9.2 Tf 0 0 0 rg (Co-Head · AIMS-DTU \(AI & Machine Learning Lab\)) Tj T* ET
-Q
-Q
-q
-1 0 0 1 368.5039 0 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.8 Tm /F1 9.2 Tf 12 TL 59.90748 0 Td (Oct 2025 to Present) Tj T* -59.90748 0 Td ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 45.68504 416.9433 cm
-q
-BT 1 0 0 1 1 11.9 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
-BT 1 0 0 1 10 11.9 Tm .5 0 Td 10.1 TL /F2 8.3 Tf 0 0 0 rg (Deployed work:) Tj /F1 8.3 Tf ( built and deployed detection models and multimodal systems that operate and navigate user interfaces and robotic) Tj T* -0.5 0 Td (systems, running on real hardware.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 45.68504 395.7433 cm
-q
-BT 1 0 0 1 1 11.9 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
-BT 1 0 0 1 10 11.9 Tm .5 0 Td 10.1 TL /F2 8.3 Tf 0 0 0 rg (Research:) Tj /F1 8.3 Tf ( lead applied AI and computer-vision research, and organize workshops, hackathons, and technical sessions while) Tj T* -0.5 0 Td (mentoring students through hands-on machine-learning projects.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 45.68504 377.7433 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 3 Tm /F2 10 Tf 13 TL (SELECTED PROJECTS) Tj T* ET
-Q
-Q
-q
-1 0 0 1 45.68504 376.1433 cm
-q
-.6 w
-1 J
-0 0 0 RG
-n 0 0 m 503.9055 0 l S
-Q
-Q
-q
-1 0 0 1 45.68504 361.1433 cm
-q
-BT 1 0 0 1 0 2.8 Tm 12 TL /F2 9.2 Tf 0 0 0 rg (Custom 8-Channel 3D Microphone Array · ) Tj /F1 9.2 Tf (Raspberry Pi Pico 2, I2S MEMS microphones) Tj T* ET
-Q
-Q
-q
-1 0 0 1 45.68504 340.9433 cm
-q
-BT 1 0 0 1 1 11.9 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
-0 0 0 rg
-BT 1 0 0 1 10 11.9 Tm /F1 8.3 Tf 10.1 TL .5 0 Td (Designed and built the array end to end: a 3D-printed frame, eight I2S MEMS microphones, and sample-synchronized firmware so all) Tj T* -0.5 0 Td (channels share a common clock, which is essential for beamforming and direction-of-arrival work.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 45.68504 329.8433 cm
-q
-BT 1 0 0 1 1 1.8 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
-0 0 0 rg
-BT 1 0 0 1 10 1.8 Tm /F1 8.3 Tf 10.1 TL .5 0 Td (Wrote a plug-and-play USB capture driver for multichannel recording on a host machine.) Tj T* -0.5 0 Td ET
-Q
-Q
-q
-1 0 0 1 45.68504 315.8433 cm
-q
-BT 1 0 0 1 0 2.8 Tm 12 TL /F2 9.2 Tf .043137 .239216 .568627 rg (Vantage) Tj 0 0 0 rg <20b720> Tj /F1 9.2 Tf (FastAPI, PWA, Qwen3-VL, MediaPipe, SQLite) Tj T* ET
-Q
-Q
-q
-1 0 0 1 45.68504 305.7433 cm
-q
-BT 1 0 0 1 1 1.8 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
-0 0 0 rg
-BT 1 0 0 1 10 1.8 Tm /F1 8.3 Tf 10.1 TL .5 0 Td (Built an offline-first PWA prototype for mass-casualty reporting and rescue coordination.) Tj T* -0.5 0 Td ET
-Q
-Q
-q
-1 0 0 1 45.68504 284.5433 cm
-q
-BT 1 0 0 1 1 11.9 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
-0 0 0 rg
-BT 1 0 0 1 10 11.9 Tm /F1 8.3 Tf 10.1 TL .5 0 Td (Combines a GPS-ranked rescue queue, medic-reviewed triage, local VLM \(Qwen3-VL\) injury cues, video-based heart- and) Tj T* -0.5 0 Td (breathing-rate estimation, and face-matched duplicate detection.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 45.68504 258.5433 cm
-q
-BT 1 0 0 1 0 14.8 Tm 12 TL /F2 9.2 Tf 0 0 0 rg (Event-Camera Respiratory and Heart Rate Detection · ) Tj /F1 9.2 Tf (OpenCV, NumPy, PyTorch, Intel RealSense D455, serial) Tj T* (communication) Tj T* ET
-Q
-Q
-q
-1 0 0 1 45.68504 238.3433 cm
-q
-BT 1 0 0 1 1 11.9 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
-0 0 0 rg
-BT 1 0 0 1 10 11.9 Tm /F1 8.3 Tf 10.1 TL .5 0 Td (Built an event-camera-simulation pipeline for respiratory- and heart-rate detection in controlled environments, achieving a) Tj T* -0.5 0 Td (respiratory-rate error of ±1 breath/min.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 45.68504 234.3433 cm
-Q
-q
-1 0 0 1 45.68504 224.2433 cm
-q
-BT 1 0 0 1 0 1.8 Tm 10.1 TL /F2 8.3 Tf .043137 .239216 .568627 rg (Direction-Conditioned Target Speaker Extraction) Tj /F1 8.3 Tf 0 0 0 rg ( · 8-mic neural beamformer, SI-SDR 0.6 to 11.2 dB at 3° separation) Tj T* ET
-Q
-Q
-q
-1 0 0 1 45.68504 222.2433 cm
-Q
-q
-1 0 0 1 45.68504 212.1433 cm
-q
-BT 1 0 0 1 0 1.8 Tm 10.1 TL /F2 8.3 Tf .043137 .239216 .568627 rg (Isaac Newton Digital Twin) Tj /F1 8.3 Tf 0 0 0 rg ( · RAG chatbot \(Gemini 2.5 Flash, ChromaDB\) with local Whisper voice and Pygame simulations) Tj T* ET
-Q
-Q
-q
-1 0 0 1 45.68504 194.1433 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 3 Tm /F2 10 Tf 13 TL (TECHNICAL SKILLS) Tj T* ET
-Q
-Q
-q
-1 0 0 1 45.68504 192.5433 cm
-q
-.6 w
-1 J
-0 0 0 RG
-n 0 0 m 503.9055 0 l S
-Q
-Q
-q
-1 0 0 1 45.68504 179.4433 cm
-q
-BT 1 0 0 1 0 1.8 Tm 10.1 TL /F2 8.3 Tf 0 0 0 rg (Languages:) Tj /F1 8.3 Tf ( Python, C/C++, JavaScript, HTML/CSS) Tj T* ET
-Q
-Q
-q
-1 0 0 1 45.68504 157.7433 cm
-q
-BT 1 0 0 1 0 11.9 Tm 10.1 TL /F2 8.3 Tf 0 0 0 rg (Speech & Audio:) Tj /F1 8.3 Tf ( MVDR, GSC, DOA estimation, dereverberation, BSS, GSS, target-speaker extraction \(TSE\), neural adaptive) Tj T* (beamforming, microphone-array design, ASR, TTS, VAD, SI-SDR evaluation, SpeechBrain, torchaudio, Whisper) Tj T* ET
-Q
-Q
-q
-1 0 0 1 45.68504 136.0433 cm
-q
-BT 1 0 0 1 0 11.9 Tm 10.1 TL /F2 8.3 Tf 0 0 0 rg (ML / AI:) Tj /F1 8.3 Tf ( PyTorch, TensorFlow, Hugging Face, scikit-learn, vision-language models \(Qwen3-VL\), LLM/VLM fine-tuning, multimodal) Tj T* (learning, RAG, paper reproduction and benchmarking) Tj T* ET
-Q
-Q
-q
-1 0 0 1 45.68504 114.3433 cm
-q
-BT 1 0 0 1 0 11.9 Tm 10.1 TL /F2 8.3 Tf 0 0 0 rg (Computer Vision:) Tj /F1 8.3 Tf ( OpenCV, MediaPipe, detection, classification, localization, video-based vital-sign estimation, event cameras, Intel) Tj T* (RealSense) Tj T* ET
-Q
-Q
-q
-1 0 0 1 45.68504 92.6433 cm
-q
-BT 1 0 0 1 0 11.9 Tm 10.1 TL /F2 8.3 Tf 0 0 0 rg (Edge & Deployment:) Tj /F1 8.3 Tf ( NVIDIA Jetson, Raspberry Pi, Pico 2, ESP32, local model deployment, inference-time profiling and optimization,) Tj T* (embedded firmware \(I2S, BLE, UDP, serial\)) Tj T* ET
-Q
-Q
-q
-1 0 0 1 45.68504 81.0433 cm
-q
-BT 1 0 0 1 0 1.8 Tm 10.1 TL /F2 8.3 Tf 0 0 0 rg (Robotics & Autonomy:) Tj /F1 8.3 Tf ( Pixhawk/ArduPilot, UAV/UGV systems, swarm control and monitoring) Tj T* ET
-Q
-Q
-q
-1 0 0 1 45.68504 69.4433 cm
-q
-BT 1 0 0 1 0 1.8 Tm 10.1 TL /F2 8.3 Tf 0 0 0 rg (Tools & Frameworks:) Tj /F1 8.3 Tf ( NumPy, SciPy, Pandas, FastAPI, React, SQLite, Git/GitHub, Docker, Podman, Linux) Tj T* ET
-Q
-Q
-q
-1 0 0 1 45.68504 57.8433 cm
-q
-BT 1 0 0 1 0 1.8 Tm 10.1 TL /F2 8.3 Tf 0 0 0 rg (Certifications:) Tj /F1 8.3 Tf ( Stanford / DeepLearning.AI Machine Learning and Deep Learning specializations · ) Tj .043137 .239216 .568627 rg (View certificates) Tj T* ET
-Q
-Q
- 
-
-endstream
 endobj
 6 0 obj
 <<
-/F1 7 0 R
-/F2 8 0 R
+/A <<
+/S /URI /Type /Action /URI (https://github.com/samarAli-7)
+>> /Border [ 0 0 0 ] /Rect [ 407.666 776.6898 434.118 786.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 7 0 obj
 <<
-/BaseFont /Helvetica
-/Encoding /WinAnsiEncoding
-/Name /F1
-/Subtype /Type1
-/Type /Font
+/A <<
+/S /URI /Type /Action /URI (https://www.linkedin.com/in/samar-ali-022540399)
+>> /Border [ 0 0 0 ] /Rect [ 441.207 776.6898 473.337 786.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 8 0 obj
 <<
-/BaseFont /Helvetica-Bold
-/Encoding /WinAnsiEncoding
-/Name /F2
-/Subtype /Type1
-/Type /Font
+/A <<
+/S /URI /Type /Action /URI (https://www.darpa.mil/news/2026/triage-finals-winners)
+>> /Border [ 0 0 0 ] /Rect [ 405.04 682.7778 481.944 692.3778 ] /Subtype /Link /Type /Annot
 >>
 endobj
 9 0 obj
 <<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/samarAli-7/OmniControl)
+>> /Border [ 0 0 0 ] /Rect [ 337.84 643.7378 382.736 653.3378 ] /Subtype /Link /Type /Annot
 >>
 endobj
 10 0 obj
 <<
 /A <<
-/S /URI
-/Type /Action
-/URI (mailto\072samarali\05601491625\100gmail\056com)
->>
-/Border [ 0 0 0 ]
-/Rect [ 171.5445 773.3433 291.182 783.5433 ]
-/Subtype /Link
-/Type /Annot
+/S /URI /Type /Action /URI (https://github.com/samarAli-7/Vantage)
+>> /Border [ 0 0 0 ] /Rect [ 40 271.3658 74.4654 281.9978 ] /Subtype /Link /Type /Annot
 >>
 endobj
 11 0 obj
 <<
 /A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057samarali\056vercel\056app\057)
->>
-/Border [ 0 0 0 ]
-/Rect [ 369.399 773.3433 400.577 783.5433 ]
-/Subtype /Link
-/Type /Annot
+/S /URI /Type /Action /URI (https://github.com/samarAli-7/SPEECH_EXTRACTION_PROJECT)
+>> /Border [ 0 0 0 ] /Rect [ 40 198.7338 225.368 208.3338 ] /Subtype /Link /Type /Annot
 >>
 endobj
 12 0 obj
 <<
 /A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057github\056com\057samarAli\0557)
->>
-/Border [ 0 0 0 ]
-/Rect [ 407.666 773.3433 434.118 783.5433 ]
-/Subtype /Link
-/Type /Annot
+/S /URI /Type /Action /URI (https://github.com/samarAli-7/DigitalTwin)
+>> /Border [ 0 0 0 ] /Rect [ 40 188.3738 138.248 197.9738 ] /Subtype /Link /Type /Annot
 >>
 endobj
 13 0 obj
 <<
 /A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057www\056linkedin\056com\057in\057samar\055ali\055022540399)
->>
-/Border [ 0 0 0 ]
-/Rect [ 441.207 773.3433 473.337 783.5433 ]
-/Subtype /Link
-/Type /Annot
+/S /URI /Type /Action /URI (https://github.com/samarAli-7/my_certifications)
+>> /Border [ 0 0 0 ] /Rect [ 389.936 34.80776 447.728 44.40776 ] /Subtype /Link /Type /Annot
 >>
 endobj
 14 0 obj
 <<
-/A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057github\056com\057samarAli\0557\057Vantage)
->>
-/Border [ 0 0 0 ]
-/Rect [ 45.685 316.8033 81.473 327.8433 ]
-/Subtype /Link
-/Type /Annot
+/Annots [ 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R ] /Contents 18 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 17 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
 >>
 endobj
 15 0 obj
 <<
-/A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057github\056com\057samarAli\0557\057SPEECH\137EXTRACTION\137PROJECT)
->>
-/Border [ 0 0 0 ]
-/Rect [ 45.685 224.3833 238.0043 234.3433 ]
-/Subtype /Link
-/Type /Annot
+/PageMode /UseNone /Pages 17 0 R /Type /Catalog
 >>
 endobj
 16 0 obj
 <<
-/A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057github\056com\057samarAli\0557\057DigitalTwin)
->>
-/Border [ 0 0 0 ]
-/Rect [ 45.685 212.2833 147.6173 222.2433 ]
-/Subtype /Link
-/Type /Annot
+/Author (Samar Ali) /CreationDate (D:20261217213303+05'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261217213303+05'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (\(unspecified\)) /Title (Samar Ali Resume) /Trapped /False
 >>
 endobj
 17 0 obj
 <<
-/A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057github\056com\057samarAli\0557\057my\137certifications)
->>
-/Border [ 0 0 0 ]
-/Rect [ 408.7436 57.9833 468.7028 67.9433 ]
-/Subtype /Link
-/Type /Annot
+/Count 1 /Kids [ 14 0 R ] /Type /Pages
 >>
 endobj
 18 0 obj
 <<
-/Type /Annot
-/Subtype /Link
-/Border [ 0 0 0 ]
-/Rect [ 354.694 626.1433 401.2736 636.4433 ]
-/A <<
-/Type /Action
-/S /URI
-/URI (https\072\057\057github\056com\057samarAli\0557\057OmniControl)
->>
->>
-endobj
-19 0 obj
-<<
-/Length 11966
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 5051
 >>
 stream
-1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
-q
-1 0 0 1 45.68504 785.5433 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 4 Tm /F2 18 Tf 22 TL 201.9578 0 Td (SAMAR ALI) Tj T* -201.9578 0 Td ET
-Q
-Q
-q
-1 0 0 1 45.68504 783.5433 cm
-Q
-q
-1 0 0 1 45.68504 772.5433 cm
-q
-BT 1 0 0 1 0 2.5 Tm 76.25351 0 Td 11 TL /F1 8.5 Tf .2 .2 .2 rg (Delhi, India · ) Tj .043137 .239216 .568627 rg (samarali.01491625@gmail.com) Tj .2 .2 .2 rg ( · +91 9953500019 · ) Tj .043137 .239216 .568627 rg (Portfolio) Tj .2 .2 .2 rg <20b720> Tj .043137 .239216 .568627 rg (GitHub) Tj .2 .2 .2 rg <20b720> Tj .043137 .239216 .568627 rg (LinkedIn) Tj T* -76.25351 0 Td ET
-Q
-Q
-q
-1 0 0 1 45.68504 754.5433 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 3 Tm /F2 10 Tf 13 TL (RESEARCH FOCUS) Tj T* ET
-Q
-Q
-q
-1 0 0 1 45.68504 752.9433 cm
-q
-.6 w
-1 J
-0 0 0 RG
-n 0 0 m 503.9055 0 l S
-Q
-Q
-q
-1 0 0 1 45.68504 719.6433 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 22 Tm /F1 8.3 Tf 10.1 TL (Speech enhancement, source separation, target-speaker extraction, beamforming, and robust ASR; efficient multimodal \(vision, audio,) Tj T* (language\) systems deployed on edge hardware; detection, classification, and localization for autonomous systems, including UAVs and) Tj T* (UGVs.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 45.68504 701.6433 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 3 Tm /F2 10 Tf 13 TL (ACHIEVEMENTS) Tj T* ET
-Q
-Q
-q
-1 0 0 1 45.68504 700.0433 cm
-q
-.6 w
-1 J
-0 0 0 RG
-n 0 0 m 503.9055 0 l S
-Q
-Q
-q
-1 0 0 1 45.68504 686.9433 cm
-q
-BT 1 0 0 1 0 1.8 Tm 10.1 TL /F2 8.3 Tf 0 0 0 rg (1st Place, Technical Capabilities Award \($300,000\), DARPA Triage Challenge Finals) Tj /F1 8.3 Tf ( \(Disaster City, College Station, TX · Nov 2026\)) Tj T* ET
-Q
-Q
-q
-1 0 0 1 45.68504 666.7433 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 11.9 Tm /F1 8.3 Tf 10.1 TL (Awarded to UAS-DTU for overall performance on the component-testing gates, competing against elite finalist teams that included) Tj T* (Carnegie Mellon University\222s Team Chiron. Followed a 2nd-place finish at Challenge Event 2 \(2025, $150,000\).) Tj T* ET
-Q
-Q
-q
-1 0 0 1 45.68504 636.4433 cm
-q
-BT 1 0 0 1 0 22 Tm 10.1 TL /F2 8.3 Tf 0 0 0 rg (My contribution:) Tj /F1 8.3 Tf ( built the audio pipeline for our autonomous triage system and the custom hardware behind it: a lab-built microphone) Tj T* (array with custom firmware, paired with a multichannel hybrid of neural adaptive beamforming and classical signal processing, plus) Tj T* (ASR/TTS. Validated in field tests before the Finals.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 45.68504 626.3433 cm
-q
-BT 1 0 0 1 0 1.8 Tm 10.1 TL /F2 8.3 Tf 0 0 0 rg (1st Prize, Electronics Prototyping Competition) Tj /F1 8.3 Tf ( \(Delhi Technological University\) · ) Tj .043137 .239216 .568627 rg (OmniControl) Tj T* ET
-Q
-Q
-q
-1 0 0 1 45.68504 608.3433 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 3 Tm /F2 10 Tf 13 TL (EDUCATION) Tj T* ET
-Q
-Q
-q
-1 0 0 1 45.68504 606.7433 cm
-q
-.6 w
-1 J
-0 0 0 RG
-n 0 0 m 503.9055 0 l S
-Q
-Q
-q
-1 0 0 1 42.51969 591.7433 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 0 cm
-q
-BT 1 0 0 1 0 2.8 Tm 12 TL /F2 9.2 Tf 0 0 0 rg (B.Tech, Electronics & Communication Engineering \(VLSI Design & Technology\)) Tj T* ET
-Q
-Q
-q
-1 0 0 1 368.5039 0 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.8 Tm /F1 9.2 Tf 12 TL 76.78028 0 Td (2025 to Present) Tj T* -76.78028 0 Td ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 45.68504 581.6433 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 1.8 Tm /F1 8.3 Tf 10.1 TL (Delhi Technological University, New Delhi · Expected graduation: 06/29) Tj T* ET
-Q
-Q
-q
-1 0 0 1 45.68504 563.6433 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 3 Tm /F2 10 Tf 13 TL (EXPERIENCE) Tj T* ET
-Q
-Q
-q
-1 0 0 1 45.68504 562.0433 cm
-q
-.6 w
-1 J
-0 0 0 RG
-n 0 0 m 503.9055 0 l S
-Q
-Q
-q
-1 0 0 1 42.51969 547.0433 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 0 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.8 Tm /F2 9.2 Tf 12 TL (Software Engineer · UAS-DTU \(Unmanned Aerial Systems Lab\)) Tj T* ET
-Q
-Q
-q
-1 0 0 1 368.5039 0 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.8 Tm /F1 9.2 Tf 12 TL 57.85588 0 Td (Sep 2025 to Present) Tj T* -57.85588 0 Td ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 45.68504 516.7433 cm
-q
-BT 1 0 0 1 1 22 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
-0 0 0 rg
-BT 1 0 0 1 10 22 Tm /F1 8.3 Tf 10.1 TL .5 0 Td (Worked on deployed autonomous robotics \(UAV/UGV\) for detection, mapping, classification, localization, and triage, assisting medics) Tj T* -0.5 0 Td (in assessing casualties using data collected from our own systems; developed the models and algorithms for these tasks. Read) Tj T* (extensively across AI, especially audio, and reproduced and benchmarked many papers.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 45.68504 485.4433 cm
-q
-BT 1 0 0 1 1 22 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
-0 0 0 rg
-BT 1 0 0 1 10 22 Tm /F1 8.3 Tf 10.1 TL .5 0 Td (Own the speech and audio subsystem \(ASR, TTS, fine-tuned language model\) for our autonomous triage robots, and built the audio) Tj T* -0.5 0 Td (pipeline for the DARPA Triage Challenge Finals system: a lab-built microphone array with custom firmware and a multichannel hybrid) Tj T* (of neural adaptive beamforming and signal processing, validated in field tests.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 45.68504 464.2433 cm
-q
-BT 1 0 0 1 1 11.9 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
-0 0 0 rg
-BT 1 0 0 1 10 11.9 Tm /F1 8.3 Tf 10.1 TL .5 0 Td (Fine-tuned open-source language and vision-language models, ran them locally, and deployed them on real edge hardware on the) Tj T* -0.5 0 Td (robots, benchmarking and optimizing inference time for on-robot use.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 45.68504 453.1433 cm
-q
-BT 1 0 0 1 1 1.8 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
-0 0 0 rg
-BT 1 0 0 1 10 1.8 Tm /F1 8.3 Tf 10.1 TL .5 0 Td (Developed a UAV-swarm control and monitoring GUI and tuned Pixhawk/ArduPilot flight controllers for field operations.) Tj T* -0.5 0 Td ET
-Q
-Q
-q
-1 0 0 1 45.68504 449.1433 cm
-Q
-q
-1 0 0 1 42.51969 437.1433 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 0 cm
-q
-BT 1 0 0 1 0 2.8 Tm 12 TL /F2 9.2 Tf 0 0 0 rg (Co-Head · AIMS-DTU \(AI & Machine Learning Lab\)) Tj T* ET
-Q
-Q
-q
-1 0 0 1 368.5039 0 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.8 Tm /F1 9.2 Tf 12 TL 59.90748 0 Td (Oct 2025 to Present) Tj T* -59.90748 0 Td ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 45.68504 416.9433 cm
-q
-BT 1 0 0 1 1 11.9 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
-BT 1 0 0 1 10 11.9 Tm .5 0 Td 10.1 TL /F2 8.3 Tf 0 0 0 rg (Deployed work:) Tj /F1 8.3 Tf ( built and deployed detection models and multimodal systems that operate and navigate user interfaces and robotic) Tj T* -0.5 0 Td (systems, running on real hardware.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 45.68504 395.7433 cm
-q
-BT 1 0 0 1 1 11.9 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
-BT 1 0 0 1 10 11.9 Tm .5 0 Td 10.1 TL /F2 8.3 Tf 0 0 0 rg (Research:) Tj /F1 8.3 Tf ( lead applied AI and computer-vision research, and organize workshops, hackathons, and technical sessions while) Tj T* -0.5 0 Td (mentoring students through hands-on machine-learning projects.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 45.68504 377.7433 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 3 Tm /F2 10 Tf 13 TL (SELECTED PROJECTS) Tj T* ET
-Q
-Q
-q
-1 0 0 1 45.68504 376.1433 cm
-q
-.6 w
-1 J
-0 0 0 RG
-n 0 0 m 503.9055 0 l S
-Q
-Q
-q
-1 0 0 1 45.68504 361.1433 cm
-q
-BT 1 0 0 1 0 2.8 Tm 12 TL /F2 9.2 Tf 0 0 0 rg (Custom 8-Channel 3D Microphone Array · ) Tj /F1 9.2 Tf (Raspberry Pi Pico 2, I2S MEMS microphones) Tj T* ET
-Q
-Q
-q
-1 0 0 1 45.68504 340.9433 cm
-q
-BT 1 0 0 1 1 11.9 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
-0 0 0 rg
-BT 1 0 0 1 10 11.9 Tm /F1 8.3 Tf 10.1 TL .5 0 Td (Designed and built the array end to end: a 3D-printed frame, eight I2S MEMS microphones, and sample-synchronized firmware so all) Tj T* -0.5 0 Td (channels share a common clock, which is essential for beamforming and direction-of-arrival work.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 45.68504 329.8433 cm
-q
-BT 1 0 0 1 1 1.8 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
-0 0 0 rg
-BT 1 0 0 1 10 1.8 Tm /F1 8.3 Tf 10.1 TL .5 0 Td (Wrote a plug-and-play USB capture driver for multichannel recording on a host machine.) Tj T* -0.5 0 Td ET
-Q
-Q
-q
-1 0 0 1 45.68504 315.8433 cm
-q
-BT 1 0 0 1 0 2.8 Tm 12 TL /F2 9.2 Tf .043137 .239216 .568627 rg (Vantage) Tj 0 0 0 rg <20b720> Tj /F1 9.2 Tf (FastAPI, PWA, Qwen3-VL, MediaPipe, SQLite) Tj T* ET
-Q
-Q
-q
-1 0 0 1 45.68504 305.7433 cm
-q
-BT 1 0 0 1 1 1.8 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
-0 0 0 rg
-BT 1 0 0 1 10 1.8 Tm /F1 8.3 Tf 10.1 TL .5 0 Td (Built an offline-first PWA prototype for mass-casualty reporting and rescue coordination.) Tj T* -0.5 0 Td ET
-Q
-Q
-q
-1 0 0 1 45.68504 284.5433 cm
-q
-BT 1 0 0 1 1 11.9 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
-0 0 0 rg
-BT 1 0 0 1 10 11.9 Tm /F1 8.3 Tf 10.1 TL .5 0 Td (Combines a GPS-ranked rescue queue, medic-reviewed triage, local VLM \(Qwen3-VL\) injury cues, video-based heart- and) Tj T* -0.5 0 Td (breathing-rate estimation, and face-matched duplicate detection.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 45.68504 258.5433 cm
-q
-BT 1 0 0 1 0 14.8 Tm 12 TL /F2 9.2 Tf 0 0 0 rg (Event-Camera Respiratory and Heart Rate Detection · ) Tj /F1 9.2 Tf (OpenCV, NumPy, PyTorch, Intel RealSense D455, serial) Tj T* (communication) Tj T* ET
-Q
-Q
-q
-1 0 0 1 45.68504 238.3433 cm
-q
-BT 1 0 0 1 1 11.9 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
-0 0 0 rg
-BT 1 0 0 1 10 11.9 Tm /F1 8.3 Tf 10.1 TL .5 0 Td (Built an event-camera-simulation pipeline for respiratory- and heart-rate detection in controlled environments, achieving a) Tj T* -0.5 0 Td (respiratory-rate error of ±1 breath/min.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 45.68504 234.3433 cm
-Q
-q
-1 0 0 1 45.68504 224.2433 cm
-q
-BT 1 0 0 1 0 1.8 Tm 10.1 TL /F2 8.3 Tf .043137 .239216 .568627 rg (Direction-Conditioned Target Speaker Extraction) Tj /F1 8.3 Tf 0 0 0 rg ( · 8-mic neural beamformer, SI-SDR 0.6 to 11.2 dB at 3° separation) Tj T* ET
-Q
-Q
-q
-1 0 0 1 45.68504 222.2433 cm
-Q
-q
-1 0 0 1 45.68504 212.1433 cm
-q
-BT 1 0 0 1 0 1.8 Tm 10.1 TL /F2 8.3 Tf .043137 .239216 .568627 rg (Isaac Newton Digital Twin) Tj /F1 8.3 Tf 0 0 0 rg ( · RAG chatbot \(Gemini 2.5 Flash, ChromaDB\) with local Whisper voice and Pygame simulations) Tj T* ET
-Q
-Q
-q
-1 0 0 1 45.68504 194.1433 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 3 Tm /F2 10 Tf 13 TL (TECHNICAL SKILLS) Tj T* ET
-Q
-Q
-q
-1 0 0 1 45.68504 192.5433 cm
-q
-.6 w
-1 J
-0 0 0 RG
-n 0 0 m 503.9055 0 l S
-Q
-Q
-q
-1 0 0 1 45.68504 179.4433 cm
-q
-BT 1 0 0 1 0 1.8 Tm 10.1 TL /F2 8.3 Tf 0 0 0 rg (Languages:) Tj /F1 8.3 Tf ( Python, C/C++, JavaScript, HTML/CSS) Tj T* ET
-Q
-Q
-q
-1 0 0 1 45.68504 157.7433 cm
-q
-BT 1 0 0 1 0 11.9 Tm 10.1 TL /F2 8.3 Tf 0 0 0 rg (Speech & Audio:) Tj /F1 8.3 Tf ( MVDR, GSC, DOA estimation, dereverberation, BSS, GSS, target-speaker extraction \(TSE\), neural adaptive) Tj T* (beamforming, microphone-array design, ASR, TTS, VAD, SI-SDR evaluation, SpeechBrain, torchaudio, Whisper) Tj T* ET
-Q
-Q
-q
-1 0 0 1 45.68504 136.0433 cm
-q
-BT 1 0 0 1 0 11.9 Tm 10.1 TL /F2 8.3 Tf 0 0 0 rg (ML / AI:) Tj /F1 8.3 Tf ( PyTorch, TensorFlow, Hugging Face, scikit-learn, vision-language models \(Qwen3-VL\), LLM/VLM fine-tuning, multimodal) Tj T* (learning, RAG, paper reproduction and benchmarking) Tj T* ET
-Q
-Q
-q
-1 0 0 1 45.68504 114.3433 cm
-q
-BT 1 0 0 1 0 11.9 Tm 10.1 TL /F2 8.3 Tf 0 0 0 rg (Computer Vision:) Tj /F1 8.3 Tf ( OpenCV, MediaPipe, detection, classification, localization, video-based vital-sign estimation, event cameras, Intel) Tj T* (RealSense) Tj T* ET
-Q
-Q
-q
-1 0 0 1 45.68504 92.6433 cm
-q
-BT 1 0 0 1 0 11.9 Tm 10.1 TL /F2 8.3 Tf 0 0 0 rg (Edge & Deployment:) Tj /F1 8.3 Tf ( NVIDIA Jetson, Raspberry Pi, Pico 2, ESP32, local model deployment, inference-time profiling and optimization,) Tj T* (embedded firmware \(I2S, BLE, UDP, serial\)) Tj T* ET
-Q
-Q
-q
-1 0 0 1 45.68504 81.0433 cm
-q
-BT 1 0 0 1 0 1.8 Tm 10.1 TL /F2 8.3 Tf 0 0 0 rg (Robotics & Autonomy:) Tj /F1 8.3 Tf ( Pixhawk/ArduPilot, UAV/UGV systems, swarm control and monitoring) Tj T* ET
-Q
-Q
-q
-1 0 0 1 45.68504 69.4433 cm
-q
-BT 1 0 0 1 0 1.8 Tm 10.1 TL /F2 8.3 Tf 0 0 0 rg (Tools & Frameworks:) Tj /F1 8.3 Tf ( NumPy, SciPy, Pandas, FastAPI, React, SQLite, Git/GitHub, Docker, Podman, Linux) Tj T* ET
-Q
-Q
-q
-1 0 0 1 45.68504 57.8433 cm
-q
-BT 1 0 0 1 0 1.8 Tm 10.1 TL /F2 8.3 Tf 0 0 0 rg (Certifications:) Tj /F1 8.3 Tf ( Stanford / DeepLearning.AI Machine Learning and Deep Learning specializations · ) Tj .043137 .239216 .568627 rg (View certificates) Tj T* ET
-Q
-Q
- 
-
-endstream
+Gau`W?$G9fd_>0W;&=TUd-hgj2V>gjbtES_R3cPO89un/UY#``@nRk7:7D.SHR+(@$$!9,]@5rel0/:P<`M:_HKlre#;3OEffu5Gi-Y]@(ERfbXOc<P8JbD`R&iLLq8"S2fla"?mur3Md"a%JnE1&.IN^Wlc<&rSbB73X_V'VR?Jd<qHY+GYm?+X=pVDP`%'AX\C:JfQD#+H=s+Jr&62UE^PLYHG5Q(NYh-p9Mk?mmKd]']uZl@ohVXKX5V]Q&\igrdEZR97#hu%U+`%V.S)eb3cfeNf04D#;qr3-ELQc/97]M8unh\l2q#UB]QU#32;.%4%*'1Q6147GR$q#=&\=[F<p(=+&)?`a(H^k9HGkQJ'SH@pFUB.fudMhHr=<df%C9;Xr:pYYrEN:@.3VnA&EZ"m.T/a/=ggM+Tb8%RN\_TdUa>miu[\GacBWjS3F-c<pe1L,;Fh(5UnT71!8]_ZIjKVo>%r)UOTEVY1?^SDEc!V(M&#VIC,4L%YZ903#1G3tF-06Z`6"oEiBM@D3p`+TP"\!0CM,1d;QOin"r@7DQn9Q14nPoJ4iPp(Q@$2@4f)AQW8,>HcVVMoF5TKEE-mW545\6Sq=\6cLt+kMh<M.W`CB``L\8#GXZ1ln&D+JF1Hdgb/^W]\j14/FZ3&7_#^*QB3]@(\eX;Ah\rM8)B9)Tt93#uukb=]B:jCa0N(:"[5I-a4@!BW_LTWQ5g=X#n+APiORZ)n6dB.f8#GjfK_dOn/Ve%XL?mPMt`sFE0IRRU!%b;;u_T>JKJ/:u_>ilh!pe*m[.rXW_+rCb\gj"t`VbQmX^W#?D[Y3K%PP,F[#,Q8$Q[_=3<()"(RWlaX+X]'eB%#KF[#HjD7EkQYJ&V+H8dK5eXd9p@NHL1:VZ>%=G.dO8PBoZi#M8.s]#/9MiZeK76F?].GD>sI+sjcnfB^/%)a[)#a#ln.q&>AW]C(png_iNbUQh,jr>8!Gi%+@BicDc4RT;f<6lO_01if56L>)anPA7ci8Ud!e5=P]<N#';cAm`XbaWcq%(=H:rAe7uUkE--$J43ZkLY8Haefc5oh4VK[6umjhK`9jtD?;K)[R,"]]d`^%B'EB>rg1Tt5%$WJ4$@.ItddYGH#n+qS;J+J7IC?1rI[>8Z38s$"B7'"=H"<GoNNBc;FIfBiW?L8jJ>YB74)_h3g3I:+7Q=q3A>>ZMQ)((;P&[_HapN6MXU'0,-\)GMq(27&[i#]@da2%?)JO2]lgVk[@(.jX*"\54`dN(G)]rcod0!](E22aGU;'n$+56>#Q^h?A$`rri_Hc]_.CZ(RQRK/=]VV*18(0%oZU:?VU;f'?c!gs`7.V0!*QK62Qg9]=E8`5m]/>a=q@.hXn=u/i]0W7riO)#od>$M36Z-n?^%LIGG<&Gru(HO6A0[`j<(+GVDTnV?7`k502)^_F0$A+s17DTRmfN8Y(i;_7fU&$(sCh1=+P"&[S0'NnZe$bR]HsaZ"bPFNT\/A)W^dhMP-^2qjQqun/g%9SgQbp^`GWC?&kM^58\\=RjDl5u#H9:"kpd<XX619J0,WJ@'XEAlJm^ulPDKE*EI!BV1LqWl)7@kct$A+s.N?2EemHnlZ5Xd/37V-jOTAUi2f/d7k*Oo?,c/J4C+b@8VC,n"5.@3$T!L=VQM4l6W.Zu>5T,TC!juF>OTbO;SM^hk()BNI.8R1bI-FqA[S)Rd&$iACmq1&9M.Ul(F)90,13THUKPRI=OEJ'ksYB/dP2Pou\UaG-QWL0-LNQ3qIeVaFe2iV&W<U8ROYr4J=0O<3d[]I^dpB:u('RB4kC/.ZJ^a:lo`F2OG$NsUF#3J>ArrO'q/AVBKFr:a@)h,X`CtWEillb/)R^1!8/stA/':#47jA[n^>kN]q-UHqYKOC#ejX=OJc'LV$Z37!PF,)%F\^o;F_$+`na\dJ$cG4eVqIj"F9a;^CM\%SUa4QJ]<A<ToM_r=GadM1pLGP(F;B@3(,.QANY4m"m2_c=>d5%(ik(W+0$D4cD+@d]C8fT]*f=06!F9oXT<eA4*aZ*Q*!F?%uk=&]arW13$ap4h*dT(&GTV6V@Tl`Wb9JWbF!ml:VCC'Vf7[$?Bieup`c*$\#UjMB#q?pOgUDeEb.nUn\6LI*LR\aRAIGroN91qG!.+(lOjQ.;j_Rc#5gnobt#]e08*cO'8CN%2ea<G_@BBHXIXH4qU(G#B70@t,fe*E+PCO'46RI>.XgIu9S277eLD])/7o<\?@3+Jtf64K&Flf)8GiAJj51AZqZ%9N/CV)_.n9P(:J&oF*'XcSNcG6\.g]>5$NX-<(uBXjL[\ScjnLNMhuI6VB/pA-',:.Z@)piGiZr"lZ2$fi&"g9Y2]>S;5X3^goRG'*Wo__mLsl:43=e!ucI!_iBDEC=NfGLsEs/Z19l6d+HKSuM.H>#X<1CaX/>UYKsbr=rPm)pn+H\(gA;,,K#5bdf^"W0$=KniHVI]p%>L3'?PkIdiZooccaq$)s>j4)g0T;#J<Gp;scP,D56?UiB]T'6(iFJ'a"R^a3=^A"q0-O83<@SQq3oR<Q-p-UIOfP"W8ob0?omHRF^.7#$0m)6K`;CYQ[+:bB=dW>Ki])kIrX)oE45UBrJEV/8]js6$ob]#=>)SQ]=>$sj&)nP:+OlZPiY#YrtD>$Q;Z@6\>Qi8c(.p:gt1:iM2Y7iY&/;VVXsb/dlSApAZGF*W-,ajR0kkqXjCmRn#\7Ggum(Clhi'bXH&Z!%(!fr%H-bW;IJVhnF:MUU"D0+]"(c)0B%MUZAcie^`gW"E#O0bG9=N;\:Bdps[Ke([i)$hP2LJu7g!&Qg08pT6]dg[D"QV1qnR:h:IuRO#MFH*UVYklp'/14J9R^59WB;Ta3Fd0sSB?17Ceiq7amptIE@HiCf'rWub8SdMVup++^.[c:6\IAo-X*n,\jC?a4g+i^qh?22%MaD'>M6E9,29r_:V1"U<fr2*>O/HP>NYm[.[>_Sa;e@'+"4P.)<-sM`;=r&)k=Nt4Z!YW4F$iWN5Hl<D&UQg[b5XgF??0Ml"E/gF-i1k]?E92VG]]ao`egJ'R^i`ANg1,sr3?EfP"M)IiJV+KeEO/]fc\pAg,3YJlV+/V^Fp5e0RiU8n8:U,dKE!//rJH(DBLZ!iW#=0neJ"3^+Ua3+Tb3f/@Cb(Qc*Sme2B6f3D+gKBcA"+"k:@2`ed:)IFnKj.ZD_LAbX@2>k4Al/r#YCajr*bpP[leB9h)2*)!6`0^J.2B_k<#3OKa2mpG8"nkEFc'ZL7V2nu/JgrV!26q9Bh[p@Vm.lG^KR.3C3u[gT4AH^&OUEs?\$$1Jt&qFe>e>V-Jd:?+aY+*<;\S1rqUaRk)T=(g*u$JQb]gl@AUa/5;K`bha^fE7J;kQ"fISMIZFH:?:6_7&(fBPY0jdo+f:<XH!^6fI[k5qTLPV:`0)WSe=6+u1@]Q:5"c$;_UXA_:<4"s"N;R)sr>[)KUNV.>WDJL;T_)WC/ZNB$H#!</m]i2[RG(n2iIVG2t?f+)\ak7H$7k7Sr(VZ!a=*Z[oe,9cHa=)ah:'hUhcUFkNN<R3V5#>/3mJ(=-]-Tk6;hb9oETuAVFRVqU`#43F5Us]EHH8qNX0`O1Ui:eV[SbDHpJLcZsS[/_F=T1Ko)B5dd4VG=jUSa[<gn>_+H>T$BHd/@S)LWVE.U^:b`VG`rV:m5jh&4clA?C)K<)IP_,TBok\=8-(onhH'3?2HQdX/u2!JS_mZ7W&dV,CIcB9"u5"fZE5Ht6oF\J=G>bQ)Nn=)cck!e'eL)#n5$G7`l5IQXnQ7JiZ+N+%WDl?6%!N2![jI++C'%u$=;;l9m!`L99K:8s8^(djg+M<RHJhlOKL<L3ib=.b!(&'1E0(V]@NYp8T.Lo)RL/5TnO;JcP*ZglA]<*5O4NiUF=G5-I,OH49"\B`S!c@Pe/-)=CdVHdV?3gjN8>To'<6/[8CHK=9d"D[R\kE9`GKW0G%[d%Bil`8,'Wi]Bl-\Zef1_l@(*u5tJn03o;DQ%d(O^^TTBPn_*C#'b0d?`adc,-7+lk1`.^'SM1[;iqDPt4#1fc+=>qd`O7n_%"#TML0rCLB3*`&?I_W"6X?2<Mam<lG2Q=cO:Gom$"/[!c8@qsBV:<RXkeZR?hr:><t^!aH?VDW#fYL\TXuXZCZTkT5[CS%RbRqo&7.H_sRRV3-o'[,<WM)l@<NX!dUqOc/1p+X#LG$[8^G9GqL$P5m3JWjWCr[SioCI"(ghBGcZEol\GWL9_dZ)8OL@)k%u;!SYWh]Pp+;s2P8XeR\=JH9)ti@/5lJCt;.c]s(!2rf>6Q?4`2apq:l"An@b4EXFe`l)cDiUU/?$^Gt^%IABLtflQ*Cl=tK#=uMl5Kr!b$gfDH?DYK-=Q.H4)_U'\A0/e#s4'n:OrQ'Q[QQ[=i1bhUM7!XjDe\Z($s/qc=_d/[Yn%5LIm=LMAQENBS(LQOuZqSV_Li54NfQAeq1RB0-a\[jp-%)9Dl0G=<$Pq[t1\P4bHLaBh3Pdj=\ojGp+]rdqmi3<N;@IQ9C9"YUUJt!TR_UW`M=:.aiVP7R]tCI)K/4?>:I)?NCQ#aZ73\<Cpmc7\jp\f)f*bTs*gggm8>U=f8[[W8s#;^%?(Dj6FE#.73P93Df<QJNL6m7K=Cnbg+"bWq'ZbnG#cCqW%nOJ4MMp=dlVTD4P]1CiI,V&^U`@bVL>/lOJ3)bAO/A_^m<n1Q#;&5lJfq!.e>N*`+6iT>+N(.P6"f,17XBGt=T8uQYE/"1k4-`ZDW'$]_.5Rpp_>qE0&,`2!'#>1X)5hY9St]#Sr$pA>AUHOI6jgY:@$d6Xu5m=%\1il%c!$+'fe)fCq)I_*8VU4#1eg*<]eR$o#&^0cF!c&$,7F:MeY^iC:R?6G:sX(\UN[+3R?@8Ui)@URKn2XIBD)5^&+'+M:q`Zd8l3:na`>(M>f8>QLC<r\T7D'o)`X%X"N(V9;^$mIsU%g=@<[sjNg8b;XV>ZnbcUt3(h%0-jhAFS^f*jrFj@*6H3sKA&N1aQ8LFf_Gqaf5kS9"+<Y:n:Whop#q,Dk]9B]4T-10.og4dn&,ujk<$,*~>endstream
 endobj
 xref
-0 20
+0 19
 0000000000 65535 f 
-0000000015 00000 n 
-0000000100 00000 n 
-0000000159 00000 n 
-0000000224 00000 n 
-0000000499 00000 n 
-0000012532 00000 n 
-0000012573 00000 n 
-0000012680 00000 n 
-0000012792 00000 n 
-0000012813 00000 n 
-0000013011 00000 n 
-0000013208 00000 n 
-0000013406 00000 n 
-0000013631 00000 n 
-0000013838 00000 n 
-0000014071 00000 n 
-0000014284 00000 n 
-0000014506 00000 n 
-0000014720 00000 n 
+0000000061 00000 n 
+0000000102 00000 n 
+0000000209 00000 n 
+0000000321 00000 n 
+0000000506 00000 n 
+0000000684 00000 n 
+0000000863 00000 n 
+0000001060 00000 n 
+0000001262 00000 n 
+0000001452 00000 n 
+0000001635 00000 n 
+0000001836 00000 n 
+0000002023 00000 n 
+0000002221 00000 n 
+0000002503 00000 n 
+0000002573 00000 n 
+0000002853 00000 n 
+0000002914 00000 n 
 trailer
 <<
-/Size 20
-/Root 3 0 R
-/Info 1 0 R
+/ID 
+[<5d8b006dce3b2f9c1dd8b8be50dbd693><5d8b006dce3b2f9c1dd8b8be50dbd693>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 16 0 R
+/Root 15 0 R
+/Size 19
 >>
 startxref
-26740
+8057
 %%EOF
